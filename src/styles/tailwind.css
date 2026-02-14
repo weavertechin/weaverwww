@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+:root{
+  --color-primary: #0ea5a4; /* teal */
+  --color-accent: #7c3aed; /* violet */
+}
